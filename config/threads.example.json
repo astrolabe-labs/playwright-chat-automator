@@ -1,0 +1,22 @@
+[
+    {
+        "name": "research-assistant",
+        "url": "https://claude.ai/chat/YOUR-THREAD-ID-HERE",
+        "message": "Good morning. What's your current status on the research task?",
+        "timeout": 120,
+        "tags": ["research", "daily"]
+    },
+    {
+        "name": "writing-assistant",
+        "url": "https://claude.ai/chat/YOUR-THREAD-ID-HERE",
+        "message": "Ready for today's writing session?",
+        "timeout": 120,
+        "tags": ["writing", "daily"]
+    },
+    {
+        "name": "code-reviewer",
+        "url": "https://claude.ai/chat/YOUR-THREAD-ID-HERE",
+        "timeout": 180,
+        "tags": ["code", "weekly"]
+    }
+]

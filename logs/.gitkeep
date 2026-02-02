@@ -1,0 +1,7 @@
+# Log Directory
+
+Automation run logs are stored here.
+
+Each run creates: `run_YYYYMMDD_HHMMSS.log`
+
+Logs are gitignored by default.

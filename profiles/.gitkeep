@@ -1,0 +1,28 @@
+# Chrome Profile Directory
+
+This is where your authenticated Chrome profiles live.
+
+## Setup
+
+Create a profile:
+
+```bash
+google-chrome --user-data-dir=./profiles/my-chat
+```
+
+Then:
+1. Navigate to your chat interface
+2. Log in
+3. Complete Cloudflare verification
+4. Close the browser
+
+Your session is now saved here.
+
+## Security Note
+
+Profile directories contain session cookies and authentication tokens.
+
+**Never commit profiles to git.**
+**Never share profile directories.**
+
+They are gitignored by default.
